@@ -1,0 +1,15 @@
+# Spark binaries
+spark-4.1.0-bin-hadoop3/
+
+# Java / JDK
+Downloads/
+*.jar
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
